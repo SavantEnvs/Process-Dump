@@ -1,0 +1,9 @@
+project: savantenvs/Process-Dump
+target: pe-module-memory
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/pe-module-memory/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_pe_module_memory
+    libfuzzer: true
+    timeout: 10

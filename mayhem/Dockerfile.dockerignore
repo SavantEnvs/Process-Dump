@@ -1,0 +1,4 @@
+# Build outputs of mayhem/build.sh (rebuilt in the image); keep .git and the source.
+mayhem/build
+fuzz_pe_*
+ctrf-report.json

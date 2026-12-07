@@ -1,0 +1,9 @@
+project: savantenvs/Process-Dump
+target: pe-header
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/pe-header/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_pe_header
+    libfuzzer: true
+    timeout: 10
